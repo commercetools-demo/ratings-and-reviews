@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import { useEffect, useMemo, useState, type FC } from 'react';
 import { useIntl } from 'react-intl';
 import {
@@ -79,7 +73,7 @@ const CommentsList: FC = () => {
   const [openId, setOpenId] = useState<string | null>(null);
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
 
-  // The selection belongs to the page on screen (spec FR-009).
+  // The selection belongs to the page on screen.
   useEffect(() => {
     setSelectedIds(new Set());
   }, [

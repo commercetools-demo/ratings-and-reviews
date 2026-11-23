@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import type { Comment } from '../types/comment';
 
 export type BulkPlan = {
@@ -13,7 +7,7 @@ export type BulkPlan = {
   skipped: Comment[];
 };
 
-/** Plans a bulk move from each comment's own transitions (constitution IX). */
+/** Plans a bulk move from each comment's own transitions (never a hardcoded state graph). */
 export function planBulk(comments: Comment[], targetStateId: string): BulkPlan {
   const changeable: Comment[] = [];
   const skipped: Comment[] = [];
@@ -36,7 +30,7 @@ export const BULK_CONCURRENCY = 4;
 
 /**
  * Runs one move per changeable comment, a few at a time; a failure never
- * stops the others. There is no bulk transition API (research R6).
+ * stops the others. There is no bulk transition API.
  */
 export async function runBulk(
   plan: BulkPlan,

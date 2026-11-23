@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 /**
  * Minimal commercetools API client for the seed scripts (Node 22, no
  * dependencies): reads the CTP_* settings from the environment or from

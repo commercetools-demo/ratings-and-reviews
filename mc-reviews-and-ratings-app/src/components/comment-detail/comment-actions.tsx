@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import type { FC } from 'react';
 import { useIntl } from 'react-intl';
 import { useShowNotification } from '@commercetools-frontend/actions-global';
@@ -26,7 +20,7 @@ type CommentActionsProps = {
 };
 
 /**
- * One button per entry of the comment's own transitions (constitution IX),
+ * One button per entry of the comment's own transitions (never a hardcoded state graph),
  * disabled, never hidden, without Manage permission.
  */
 const CommentActions: FC<CommentActionsProps> = ({

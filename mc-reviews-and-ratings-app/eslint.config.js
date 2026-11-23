@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 process.env.ENABLE_NEW_JSX_TRANSFORM = 'true';
 
 const graphqlPlugin = require('@graphql-eslint/eslint-plugin');
@@ -11,12 +5,7 @@ const mcAppConfig = require('@commercetools-frontend/eslint-config-mc-app');
 
 module.exports = [
   {
-    ignores: [
-      'public/**',
-      'src/types/generated/**',
-      'schemas/**',
-      'scripts/screenshots/**',
-    ],
+    ignores: ['public/**', 'src/types/generated/**', 'schemas/**'],
   },
   ...mcAppConfig,
   {

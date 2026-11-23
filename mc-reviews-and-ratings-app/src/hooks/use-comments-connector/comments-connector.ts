@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useApolloClient } from '@apollo/client';
 import {
@@ -63,7 +57,7 @@ export function useComments(states: ReviewStateInfo[]) {
     [data, states]
   );
   // Search mode: the server returned the newest `SEARCH_CAP` comments of the
-  // state filter; search, sort and page happen here (research R3).
+  // state filter; search, sort and page happen here.
   const searched = useMemo(
     () =>
       searching
@@ -92,7 +86,7 @@ export type CommentCounts = Record<string, number>;
 
 /**
  * Live counts for the whole project: `all` and one per state, each a
- * `limit: 0` query (research R3).
+ * `limit: 0` query.
  */
 export function useCommentCounts(states: ReviewStateInfo[]) {
   const client = useApolloClient();
@@ -183,7 +177,7 @@ export function useTransitionComment(states: ReviewStateInfo[]) {
   return { transition, loading };
 }
 
-/** Moves many comments to one state: one transition each (research R6). */
+/** Moves many comments to one state: one transition each. */
 export function useBulkTransition(states: ReviewStateInfo[]) {
   const { transition } = useTransitionComment(states);
   return useCallback(

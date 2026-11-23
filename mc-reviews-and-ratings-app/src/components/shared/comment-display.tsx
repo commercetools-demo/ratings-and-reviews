@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import type { ComponentProps, FC } from 'react';
 import { useIntl } from 'react-intl';
 import { Badge, Text } from '@commercetools/nimbus';
@@ -48,7 +42,7 @@ export const StateBadge: FC<StateBadgeProps> = ({
   );
 };
 
-/** Name and product with their fallback labels (FR-013). */
+/** Name and product with their fallback labels. */
 export const useFallbacks = () => {
   const intl = useIntl();
   return {

@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import {
   createContext,
   useContext,
@@ -34,7 +28,7 @@ type CommentsQueryProviderProps = {
 
 /**
  * Holds page, size, state filter, search and sort above the list and the
- * detail panel, so they survive opening and closing a comment (FR-018).
+ * detail panel, so they survive opening and closing a comment.
  */
 const CommentsQueryProvider: FC<CommentsQueryProviderProps> = ({
   children,

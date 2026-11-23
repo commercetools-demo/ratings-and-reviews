@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import { toReviewStates, useReviewStates } from './review-states-connector';
 import { createFakeBackend } from '../../test-utils/fake-backend';
 import { RAW_STATES } from '../../test-utils/fixtures';

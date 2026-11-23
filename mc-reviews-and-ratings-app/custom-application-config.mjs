@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import { PERMISSIONS } from './src/constants';
 
 /**
@@ -24,7 +18,7 @@ const config = {
     },
   },
   // Reviews and product names: products scopes; reviewer email: customers;
-  // review states and their transitions: states (research R2, task T048).
+  // review states and their transitions: states (not yet confirmed against a live project).
   // The registration in the Merchant Center must carry the same list.
   oAuthScopes: {
     view: ['view_products', 'view_customers', 'view_states'],

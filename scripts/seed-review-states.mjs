@@ -1,10 +1,4 @@
 #!/usr/bin/env node
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 /**
  * Seeds the three ReviewState States the Reviews and Ratings app moderates with
  * (docs/SETUP.md, docs/MODERATION-FLOW.md), following the commercetools review

@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import CommentsList from './components/comments-list/comments-list';
 import { CommentsQueryProvider } from './hooks/query-state-context';
 

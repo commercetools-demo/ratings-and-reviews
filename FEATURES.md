@@ -3,7 +3,7 @@
 Reviews and Ratings is a Merchant Center custom application for **moderating product review comments**: a queue of the project's reviews with state tabs and counts, search, sorting, a detail view and single or bulk decisions. Moderators work without a ticket and without a deployment.
 
 
-How it is built, in short: a comment is a commercetools **Review**; its moderation state is a `ReviewState` State (Pending approval, Approved, Rejected). The app only reads reviews and runs the `transitionState` update action through the Merchant Center GraphQL proxy; it owns no data and no API client. Details: [`specs/001-comment-moderation/spec.md`](./specs/001-comment-moderation/spec.md), states and flow diagrams: [`docs/MODERATION-FLOW.md`](./docs/MODERATION-FLOW.md), setup: [`docs/SETUP.md`](./docs/SETUP.md).
+How it is built, in short: a comment is a commercetools **Review**; its moderation state is a `ReviewState` State (Pending approval, Approved, Rejected). The app only reads reviews and runs the `transitionState` update action through the Merchant Center GraphQL proxy; it owns no data and no API client. States and flow diagrams: [`docs/MODERATION-FLOW.md`](./docs/MODERATION-FLOW.md), setup: [`docs/SETUP.md`](./docs/SETUP.md).
 
 ## Comment queue
 
@@ -57,4 +57,4 @@ How it is built, in short: a comment is a commercetools **Review**; its moderati
 
 ## Screenshots
 
-The images in `docs/screenshots/` come from the seeded sample reviews (`scripts/seed-reviews.mjs`) in a commercetools sample project. They are regenerated with the Playwright scripts in [`mc-reviews-and-ratings-app/scripts/screenshots`](./mc-reviews-and-ratings-app/scripts/screenshots) (the signed-in user's picture is hidden). The scripts only navigate and select; they never change a comment.
+The images in `docs/screenshots/` come from the seeded sample reviews (`scripts/seed-reviews.mjs`) in a commercetools sample project. The signed-in user's picture is hidden, and no comment was changed to take them.

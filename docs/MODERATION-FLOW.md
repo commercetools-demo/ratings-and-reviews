@@ -1,6 +1,6 @@
 # Comment moderation: states and flow
 
-How a comment travels from a shopper's submission to a decision, which states exist, and how the Reviews and Ratings app reads and changes them. The state model follows the commercetools [review approval process](https://docs.commercetools.com/guides/review-ratings#review-approval-process), extended by a `rejected` state. Setup of the states: [`SETUP.md`](./SETUP.md), behavior: [`../FEATURES.md`](../FEATURES.md), specification: [`../specs/001-comment-moderation/spec.md`](../specs/001-comment-moderation/spec.md).
+How a comment travels from a shopper's submission to a decision, which states exist, and how the Reviews and Ratings app reads and changes them. The state model follows the commercetools [review approval process](https://docs.commercetools.com/guides/review-ratings#review-approval-process), extended by a `rejected` state. Setup of the states: [`SETUP.md`](./SETUP.md) and behavior: [`../FEATURES.md`](../FEATURES.md).
 
 ## 1. The states
 
@@ -145,4 +145,4 @@ Query predicates match exactly, so partial-text search cannot run on the server.
 | Two comments selected, with the bulk bar | ![Bulk bar](./screenshots/bulk.png) |
 | Search, and the no-match state with a way to reset | ![Search](./screenshots/search.png) |
 
-They are regenerated with [`../mc-reviews-and-ratings-app/scripts/screenshots`](../mc-reviews-and-ratings-app/scripts/screenshots) and never change a comment.
+No comment was changed to take them.

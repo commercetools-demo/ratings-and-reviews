@@ -1,9 +1,3 @@
-/*
- * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 commercetools GmbH and the ct-builders contributors
- * Freely available, AS IS and UNSUPPORTED. See LICENSE.
- */
-
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { buildReviews, highestSeeded, keyFor, rng, run, summarize } from './seed-reviews.mjs';

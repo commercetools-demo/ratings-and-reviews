@@ -2,7 +2,7 @@
 
 Reviews and Ratings is a Merchant Center custom application. Registering it, installing it and giving teams access are manual steps in the Merchant Center. The app is built once and can be hosted on **Connect** (production) or **Netlify** (development, preview); both serve the same bundle and only environment variables differ.
 
-> The application is not scaffolded yet; this describes the target setup. Check the scopes against `mc-reviews-and-ratings-app/custom-application-config.mjs` once it exists.
+> The application is implemented and builds, but has not yet been walked through against a live project. Check the scopes below against `mc-reviews-and-ratings-app/custom-application-config.mjs`, and see "Known limits and open checks" in [`FEATURES.md`](../FEATURES.md).
 
 ## 1. Prerequisites in the project (once per project)
 
@@ -54,7 +54,7 @@ Seeded reviews have the key `seed-review-NNN`: a rerun only tops up to `--count`
    - View: `view_products`, `view_customers`, `view_states`
    - Manage: `manage_products`
 
-   Reviews and the product names are read under the products scopes, the reviewer's contact under `view_customers`. `view_states` is for the review states and their transitions; the plan (research R2) verifies on first run whether the proxy needs it and drops it if not. Use a placeholder Application URL until the first deploy. Note the Application ID (`CUSTOM_APPLICATION_ID`).
+   Reviews and the product names are read under the products scopes, the reviewer's contact under `view_customers`. `view_states` is for the review states and their transitions; whether the proxy needs it has not been confirmed against a live project, so try without it and drop it if the app works. Use a placeholder Application URL until the first deploy. Note the Application ID (`CUSTOM_APPLICATION_ID`).
 3. After the first deploy: set the Application URL, move the state to "Ready", install it for the project.
 4. Teams: give moderators **Manage**, others **View**.
 
@@ -78,8 +78,6 @@ npm install            # also generates the Nimbus theme types
 cp ../.env.example .env.local   # set INITIAL_PROJECT_KEY, CLOUD_IDENTIFIER, ...
 npm start              # dev server, opens the Merchant Center
 ```
-
-`npm run generate-types:ctp` (interactive browser login) must be run by a person, not in a headless job.
 
 ## 5. Permissions check
 

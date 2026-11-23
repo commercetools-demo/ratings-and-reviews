@@ -17,7 +17,6 @@
     "lint": "eslint . --format eslint-formatter-pretty",
     "format": "prettier --write '**/*.{js,ts,tsx}'",
     "typecheck": "tsc --noEmit",
-    "generate-types:ctp": "node ./scripts/login.js && graphql-codegen -r ./scripts/load-env.js --config codegen.ctp.yml",
     "generate-types:chakra": "chakra typegen node_modules/@commercetools/nimbus/dist/theme.es.js",
     "postinstall": "npm run generate-types:chakra"
   },
